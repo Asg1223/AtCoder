@@ -1,3 +1,6 @@
+/*
+https://github.com/Asg1223/AtCoder/blob/main/template/template.cpp より
+*/
 #include <bits/stdc++.h>
 using namespace std;
 
